@@ -109,3 +109,4 @@ php artisan serve
 
 ## 🤹🏻‍♂️ ERD 
 ### Relational
+![App Screenshot](https://github.com/dinaaalyh/vehicle-booking-management/blob/main/public/images/ERD.drawio.png?raw=true)
